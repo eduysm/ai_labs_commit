@@ -1,0 +1,15 @@
+Correo:
+
+Outlook
+Interés en vuestras APIs de datos: precios y documentación
+Desde Tony Martinez <tonPmarccinez@xfxgdh.com>
+Fecha Sáb 21/11/2026 11:26
+Para data_estudios <data_estudios@idealista.com>
+Buenos días:
+Soy NAMING_TONY, de huhugo.
+Estamos desarrollando una plataforma de análisis de inversión inmobiliaria con alcance nacional (y especial interés n La Palma) y nos interesa
+integrar vuestros datos de forma recurrente, en concreto la API de testigos y la de valoración.
+¿Podríais enviarnos la documentación técnica, los planes de precio y las condiciones de licencia? Si lo preferís,
+podemos hacer una llamada breve.
+Un saludo,
+NAMING_TONY
